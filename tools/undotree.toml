@@ -1,0 +1,10 @@
+########################################
+# Undo tree
+# -------------------------------------
+# Tree like interface of undo and redo
+########################################
+
+[[plugins]]
+lazy = true
+on_event = 'VimEnter'
+repo = 'mbbill/undotree'

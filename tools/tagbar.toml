@@ -1,0 +1,13 @@
+########################################
+# Tagbar
+# -------------------------------------
+# One of the IDE like tag ui.
+########################################
+
+[[plugins]]
+repo = 'preservim/tagbar'
+on_event = 'VimEnter'
+lazy = true
+hook_add = '''
+let g:tagbar_width = 15
+'''

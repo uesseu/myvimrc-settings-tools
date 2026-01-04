@@ -1,0 +1,10 @@
+########################################
+# Readable fold
+# -------------------------------------
+# Make fold readable
+########################################
+
+[[plugins]]
+lazy = true
+on_event = 'VimEnter'
+repo = 'lambdalisue/readablefold.vim'

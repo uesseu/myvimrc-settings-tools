@@ -1,0 +1,12 @@
+########################################
+# Git
+# -------------------------------------
+# Plugins for git.
+########################################
+
+[[plugins]]
+# Git commands for vim
+on_event = 'VimEnter'
+lazy = true
+repo = 'tpope/vim-fugitive'
+
